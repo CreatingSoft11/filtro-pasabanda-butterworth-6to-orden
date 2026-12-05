@@ -16,7 +16,7 @@ Proyecto desarrollado para la asignatura *Teoría de Circuitos 2* — Ingenierí
 | **Frecuencia central geométrica ($f_0$)** | 1010 Hz |
 | **Ancho de banda ($BW$)** | 3100 Hz |
 | **Alimentación** | $\pm 12\text{ V}$ |
-| **Tensión máxima (Entrada / Salida)** | $1\text{ V}_{pp}$ / $10\text{ V}_{pp}$ |
+| **Tensión máxima (Entrada / Salida)** | 1 V<sub>pp</sub> / 10 V<sub>pp</sub> |
 | **Tolerancias objetivo** | $\pm 1\text{ dB}$ en amplitud · $\pm 2\%$ en frecuencia |
 | **Dimensiones PCB** | FR4, $8\text{ cm} \times 4\text{ cm}$, conector normalizado de 8 pines |
 
